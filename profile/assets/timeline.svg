@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-label="LibraxisAI timeline · 2024 to today">
+  <rect width="1280" height="300" fill="#0a0a0a"/>
+
+  <line x1="60" y1="40" x2="1220" y2="40" stroke="#1a1815" stroke-width="1"/>
+  <text font-family="ui-monospace, 'JetBrains Mono', 'IBM Plex Mono', Menlo, Consolas, monospace" x="60" y="30" font-size="10" letter-spacing="3" fill="#6b6862">№ 001  ·  EVOLUTION  ·  LOCAL-FIRST INFERENCE</text>
+  <text font-family="ui-monospace, 'JetBrains Mono', 'IBM Plex Mono', Menlo, Consolas, monospace" x="1220" y="30" font-size="10" letter-spacing="3" fill="#6b6862" text-anchor="end">MMXXIV — DEC MMXXVI</text>
+
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="60" y="110" font-size="38" fill="#e8e6e1">from cloud API wrappers → native <tspan fill="#a8d8c5">Apple Silicon engines</tspan>.</text>
+
+  <line x1="90" y1="220" x2="1190" y2="220" stroke="#23211e" stroke-width="1"/>
+  <line x1="90" y1="220" x2="1190" y2="220" stroke="#c99a3b" stroke-width="1" stroke-linecap="round"/>
+
+  <g transform="translate(120,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2024 · Q4</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">libraxis</text>
+  </g>
+  <g transform="translate(295,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2025 · Q2</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">mlx weights</text>
+  </g>
+  <g transform="translate(475,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2025 · Q4</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">batch server</text>
+  </g>
+  <g transform="translate(655,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2026 · Q2</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">whisper q4</text>
+  </g>
+  <g transform="translate(835,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2026 · Q3</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">mtplx · lu</text>
+  </g>
+  <g transform="translate(1015,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="2" text-anchor="middle" fill="#4a8a7a">2026 · Q4</text>
+    <circle r="3.5" fill="#c99a3b"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">mlx-swift-lm</text>
+  </g>
+  <g transform="translate(1190,220)">
+    <text font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" y="-22" font-size="9" letter-spacing="3" text-anchor="middle" fill="#a8d8c5">TODAY</text>
+    <circle r="10" fill="none" stroke="#a8d8c5" stroke-width="1" opacity="0.45"/>
+    <circle r="4.5" fill="#a8d8c5"/>
+    <text font-family="'Instrument Serif', Georgia, serif" font-style="italic" y="28" font-size="18" text-anchor="middle" fill="#e8e6e1">on-device</text>
+  </g>
+
+  <line x1="60" y1="270" x2="1220" y2="270" stroke="#1a1815" stroke-width="1"/>
+  <text font-family="ui-monospace, 'JetBrains Mono', 'IBM Plex Mono', Menlo, Consolas, monospace" x="60" y="288" font-size="10" letter-spacing="3" fill="#4a4844">// 15 PUBLIC REPOS  ·  43+ HF MODELS  ·  3 SISTER ORGS</text>
+  <text font-family="ui-monospace, 'JetBrains Mono', 'IBM Plex Mono', Menlo, Consolas, monospace" x="1220" y="288" font-size="10" letter-spacing="3" fill="#4a4844" text-anchor="end">libraxis.com</text>
+</svg>

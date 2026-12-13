@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="LibraxisAI · local-first inference">
+  <rect width="1200" height="630" fill="#0e0e0e"/>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="56" y="56" font-size="15" letter-spacing="6" fill="#f5f1e7" fill-opacity="0.55">~/LibraxisAI · ENGINE</text>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="1144" y="56" text-anchor="end" font-size="15" letter-spacing="6" fill="#3d7a72">● MAIN</text>
+  <line x1="56" y1="80" x2="1144" y2="80" stroke="#f5f1e7" stroke-opacity="0.18"/>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="56" y="160" font-size="14" letter-spacing="6" fill="#c99a3b">01 / WEIGHTS &amp; MLX</text>
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="56" y="340" font-size="148" letter-spacing="-5" fill="#f5f1e7">libraxis</text>
+  <rect x="652" y="232" width="14" height="130" fill="#c99a3b"/>
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="56" y="395" font-size="28" fill="#f5f1e7" fill-opacity="0.6">// mlx-swift · mtplx · open weights</text>
+  <g transform="translate(765, 260)">
+    <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="0" y="60" font-size="116" font-weight="700" fill="#c99a3b">→</text>
+  </g>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="920" y="160" font-size="14" letter-spacing="6" fill="#a8d8c5">02 / LOCAL</text>
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="920" y="280" font-size="56" fill="#f5f1e7">private</text>
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="920" y="340" font-size="56" fill="#f5f1e7">native</text>
+  <text font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" x="920" y="400" font-size="56" fill="#a8d8c5">inference.</text>
+  <line x1="56" y1="556" x2="1144" y2="556" stroke="#f5f1e7" stroke-opacity="0.18"/>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="56" y="595" font-size="15" letter-spacing="6" fill="#f5f1e7" fill-opacity="0.55">LOCAL-FIRST INFERENCE</text>
+  <text font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" x="1144" y="595" text-anchor="end" font-size="15" letter-spacing="6" fill="#f5f1e7" fill-opacity="0.55">github.com/LibraxisAI</text>
+</svg>
